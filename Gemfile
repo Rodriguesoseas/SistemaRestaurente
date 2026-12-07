@@ -17,7 +17,7 @@ gem "stimulus-rails"
 # Use Tailwind CSS [https://github.com/rails/tailwindcss-rails]
 gem "tailwindcss-rails"
 gem "devise", "~> 5.0"
-gem "rails-i18n", "~> 8.0"
+gem "rails-i18n", "~> 8.1"
 gem "chartkick", "~> 5.0"
 gem "csv", "~> 3.0"
 
